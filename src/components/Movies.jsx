@@ -9,10 +9,6 @@ function Movies() {
       console.log(res);
       
     })
-    // axios.get(`https://www.omdbapi.com/?apikey=89ed9c3f`).then(function(res){
-    //   console.log(res, 'Hello');
-    //   // setMovies(res?.data?.)
-    // })
   }, [])
   return (
     < >
